@@ -1,55 +1,73 @@
+ <div align="center">
 
-# Gustavo Teixeira | Portfólio Profissional
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00B0FF&height=180&section=header&text=Gustavo%20Teixeira&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-Online-0F375B?style=for-the-badge" />
+  # 💻 Portfólio Profissional
+
+  **Tecnologia, desenvolvimento e soluções digitais.**
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/Portfolio-Online-0F375B?style=for-the-badge&logo=googlechrome&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Concluído-2ea44f?style=for-the-badge" />
-</p>
+  <img src="https://img.shields.io/badge/Desenvolvimento-Web-00B0FF?style=for-the-badge&logo=webflow&logoColor=white" />
 
-<p align="center">
-  Portfólio profissional desenvolvido para apresentar minha trajetória, projetos, habilidades técnicas e soluções na área de Tecnologia da Informação e Desenvolvimento de Software.
-</p>
+  <br/><br/>
 
-<p align="center">
   <a href="https://gustavoteixeirasilva.github.io/Portfolio-Gustavo/">
-    <strong>🌐 Acessar Portfólio</strong>
+    <img src="https://img.shields.io/badge/🌐%20ACESSAR%20PORTFÓLIO-0F375B?style=for-the-badge" />
   </a>
-</p>
+
+</div>
 
 ---
 
 ## 📌 Sobre o Projeto
 
-Este projeto consiste em um portfólio web pessoal, desenvolvido com o objetivo de centralizar minhas experiências, conhecimentos e projetos em um único ambiente digital.
+O **Portfólio Profissional** é uma aplicação web pessoal desenvolvida para apresentar minha trajetória acadêmica e profissional, projetos, competências técnicas e experiências na área de Tecnologia da Informação e Desenvolvimento de Software.
 
-A aplicação apresenta uma interface moderna, responsiva e intuitiva, permitindo que visitantes conheçam meu perfil profissional, acompanhem meus trabalhos e entrem em contato.
+A plataforma centraliza minhas principais atividades em um ambiente digital moderno, responsivo e intuitivo, proporcionando aos visitantes uma visão organizada das minhas habilidades e trabalhos desenvolvidos.
 
-O desenvolvimento prioriza organização, usabilidade, identidade visual e compatibilidade com diferentes dispositivos.
+O projeto foi construído priorizando identidade visual, experiência do usuário, acessibilidade e compatibilidade com diferentes dispositivos.
 
 ## 🚀 Funcionalidades
 
-- **Página Inicial:** apresentação pessoal e introdução ao perfil profissional.
-- **Sobre Mim:** informações acadêmicas, trajetória profissional e conhecimentos técnicos.
-- **Projetos:** apresentação de sistemas, aplicações e trabalhos desenvolvidos.
-- **Serviços:** demonstração de soluções e atividades relacionadas à tecnologia.
-- **Contato:** canais de comunicação e formulário para contato.
-- **Responsividade:** adaptação da interface para computadores, tablets e smartphones.
-- **Interatividade:** recursos dinâmicos e validações utilizando JavaScript.
+- 🏠 **Página Inicial:** apresentação pessoal e introdução ao perfil profissional.
+- 👨‍💻 **Sobre Mim:** trajetória acadêmica, profissional e conhecimentos técnicos.
+- 💼 **Projetos:** exposição de sistemas, aplicações e trabalhos desenvolvidos.
+- 🛠️ **Serviços:** apresentação de soluções e atividades relacionadas à tecnologia.
+- 📩 **Contato:** canais de comunicação e formulário para contato.
+- 📱 **Responsividade:** adaptação para computadores, tablets e smartphones.
+- ⚡ **Interatividade:** recursos dinâmicos e validações utilizando JavaScript.
 
 ## 🛠️ Tecnologias Utilizadas
 
-<p>
+<div align="center">
+
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
-</p>
+
+</div>
 
 | Tecnologia | Aplicação |
 |---|---|
-| HTML5 | Estruturação das páginas |
-| CSS3 | Estilização e responsividade |
-| JavaScript | Interatividade e manipulação do DOM |
-| Git | Controle de versão |
-| GitHub | Hospedagem do código-fonte |
-| GitHub Pages | Publicação do portfólio |
+| 🌐 **HTML5** | Estruturação das páginas |
+| 🎨 **CSS3** | Estilização, layout e responsividade |
+| ⚡ **JavaScript** | Interatividade e manipulação do DOM |
+| 🔧 **Git** | Controle de versão |
+| 🐙 **GitHub** | Hospedagem do código-fonte |
+| 🚀 **GitHub Pages** | Publicação da aplicação web |
+
+## 🧠 Conceitos e Recursos Aplicados
+
+Durante o desenvolvimento, foram trabalhados conceitos importantes de desenvolvimento web:
+
+- Estruturação semântica com HTML5.
+- Desenvolvimento de interfaces com CSS3.
+- Manipulação do DOM com JavaScript.
+- Design responsivo.
+- Experiência e usabilidade do usuário (UX/UI).
+- Organização e manutenção de código.
+- Versionamento de projetos com Git.
 
 ## 📂 Estrutura do Projeto
 
@@ -66,60 +84,85 @@ Portfolio-Gustavo/
 ├── contato.html
 │
 ├── script.js
+├── style.css
 │
 └── README.md
 ```
 
 ## 💻 Como Executar o Projeto
 
-Para visualizar o projeto localmente:
+### Pré-requisitos
 
-1. Faça o clone do repositório:
+- Navegador atualizado.
+- Git instalado (opcional para clonar o projeto).
+- Editor de código, como Visual Studio Code.
+
+### Instalação
+
+**1. Clone o repositório:**
 
 ```bash
 git clone https://github.com/gustavoteixeirasilva/Portfolio-Gustavo.git
 ```
 
-2. Acesse a pasta:
+**2. Acesse a pasta do projeto:**
 
 ```bash
 cd Portfolio-Gustavo
 ```
 
-3. Abra o arquivo `index.html` no navegador.
+**3. Abra o projeto no Visual Studio Code.**
 
-Não é necessário instalar dependências ou configurar um servidor para visualizar a versão estática.
+**4. Execute o arquivo `index.html`** no navegador para visualizar a aplicação.
 
 ## 🌐 Publicação
 
-O projeto está hospedado gratuitamente por meio do GitHub Pages.
+O portfólio está publicado gratuitamente utilizando o GitHub Pages, permitindo acesso online aos projetos e informações profissionais.
 
-**Acesse:**  
-https://gustavoteixeirasilva.github.io/Portfolio-Gustavo/
+<div align="center">
+
+  <a href="https://gustavoteixeirasilva.github.io/Portfolio-Gustavo/">
+    <img src="https://img.shields.io/badge/ACESSAR%20PORTFÓLIO-00B0FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+
+</div>
 
 ## 👨‍💻 Desenvolvedor
 
-**Gustavo Henrique Teixeira da Silva**
+<div align="center">
 
-Estudante de Engenharia de Software e profissional da área de Tecnologia da Informação, com interesse em desenvolvimento de sistemas, infraestrutura, suporte técnico e soluções tecnológicas.
+  ### Gustavo Henrique Teixeira da Silva
 
-Busco constantemente aprimorar meus conhecimentos e desenvolver projetos que unam tecnologia, organização e resolução de problemas.
+  **Estudante de Engenharia de Software | Tecnologia da Informação**
 
-### Contato e Redes
+  Interessado em desenvolvimento de sistemas, infraestrutura, suporte técnico e soluções tecnológicas.
 
-<p>
+  Busco constantemente aprimorar meus conhecimentos, desenvolver projetos práticos e transformar ideias em soluções digitais.
+
+  <br/>
+
   <a href="https://github.com/gustavoteixeirasilva">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://gustavoteixeirasilva.github.io/Portfolio-Gustavo/">
     <img src="https://img.shields.io/badge/Portfólio-0F375B?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-</p>
+  <a href="https://www.linkedin.com/in/gustavoteixeiratech/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+</div>
 
 ---
 
-<p align="center">
-  Desenvolvido por <strong>Gustavo Teixeira</strong>  
-  <br>
-  © 2026 — Todos os direitos reservados.
-</p>
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00B0FF&height=100&section=footer" width="100%" />
+
+  **Desenvolvido com 💙 tecnologia e dedicação.**
+
+  <sub>Gustavo Teixeira | 2026</sub>
+
+  <sub>© Todos os direitos reservados.</sub>
+
+</div>
